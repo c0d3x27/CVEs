@@ -5,7 +5,6 @@
 <p align="center">
   <strong>CVEs Repository Views</strong><br>
   <img src="https://komarev.com/ghpvc/?username=c0d3x27-CVEs&amp;label=README+VIEWS&amp;color=007ec6&amp;style=for-the-badge" alt="CVEs repository README view counter"><br>
-  <sub>Approximate README views (not unique visitors). <a href="https://github.com/c0d3x27/CVEs/graphs/traffic">See GitHub's last 14 days of traffic</a>.</sub>
 </p>
 
 ## Some of my CVEs collection
